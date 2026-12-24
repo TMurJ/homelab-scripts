@@ -30,3 +30,8 @@ netdoc/
 # Docker and container-related files
 docker/
 *docker*
+
+# Pi-hole installer and backups
+pihole-installer.sh
+pihole_bkp/
+*teleporter*.zip
