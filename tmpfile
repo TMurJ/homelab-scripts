@@ -1,0 +1,32 @@
+#!/bin/bash
+
+usage() {
+		cat <<EOF
+Usage: $(basename "$0") <filename_to_backup> [-help]	
+List all ip addresses in the range.
+Arguments:
+	base_ip    base ip address, defaults to 192.168.1
+	start_ip   starting ip address, defaults to 1
+	stop_ip    stopping ip address, defaults to 254
+Options:
+	-help                   Display this help message and exit
+EOF
+}
+
+#check for command line arguments
+if [[ "$1" == "-help" || "$1" == "-h" || "$1" == "--help" ]]; then
+		usage
+		exit 0
+fi
+
+# script to ping all ip addresses
+base_ip=${1:-192.168.1}
+start_ip=${2:-1}
+stop_ip=${3:-254}
+
+
+for n in {start_ip..stop_ip};
+do
+	ping -c 1 ${base_ip}.${n} && echo ${base_ip}.${n} is up
+done
+

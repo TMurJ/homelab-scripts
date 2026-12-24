@@ -1,0 +1,9 @@
+sudo blkid
+sudo fdisk -l | tail -23
+sudo mount /dev/sda1 /mnt/bootbkp
+sudo mount /dev/sda2 /mnt/data
+mount | grep "/sd"
+echo " "
+echo " Add the following entries to /etc/fstab"
+echo "/dev/sda1 /mnt/bootbkp vfat defaults,noatime 0 0"
+echo "/dev/sda2 /mnt/data ext4  defaults,noatime  0  0"

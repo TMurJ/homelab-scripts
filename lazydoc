@@ -1,0 +1,4 @@
+#!/bin/bash
+
+cd ~
+/home/tjm/.local/bin/lazydocker $1

@@ -1,0 +1,23 @@
+127.0.0.1	localhost
+::1		localhost ip6-localhost ip6-loopback
+ff02::1		ip6-allnodes
+ff02::2		ip6-allrouters
+
+#127.0.1.1		raspberrypi
+192.168.1.223  adlcm
+192.168.1.10 pisrv
+192.168.1.20 pisrve
+
+192.168.1.11 pidev
+192.168.1.21 pideve
+
+192.168.1.12 raspidev
+192.168.1.22 raspideve
+
+192.168.1.30 tjm-dt1 dt1
+
+192.168.1.15 ras5
+192.168.1.17 lt1
+192.168.1.5 z440
+192.168.1.35 z440w
+192.168.1.245 z440win

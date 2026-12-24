@@ -1,0 +1,15 @@
+#!/bin/bash
+
+NPM_IP=192.168.1.5
+NPM_PORT=81
+NPM_BASE="http://${NPM_IP}:${NPM_PORT}/api/nginx"
+
+TOKEN=$(curl -s -X POST "http://${NPM_IP}:81/api/tokens" -H "Content-Type: application/json" -d '{"identity":"autoproxy@tmdev.pro","secret":"nomon3y4you!"}' | jq -r '.token' )
+#| jq -r '.token')
+
+echo "Token=${TOKEN}"
+echo "NPM_BASE=${NPM_BASE}"
+
+curl -s -X GET "${NPM_BASE}/certificates" \
+  -H "Authorization: Bearer $TOKEN" | jq '.[] | {id, nice_name, domain_names, expires_on}'
+

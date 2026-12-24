@@ -1,0 +1,32 @@
+# VS Code workspace settings & window colors
+.vscode/
+
+# System audit logs and output
+sysdoc/
+*sysdoc*
+*.log
+*.csv
+*.json
+!package.json
+
+# Environment variables and secrets
+.env
+*.env
+*secret*
+*credential*
+
+# Temporary backups, swap files, and OS clutter
+*.bak
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Network audit logs and output
+netdoc/
+*netdoc*
+
+# Docker and container-related files
+docker/
+*docker*
